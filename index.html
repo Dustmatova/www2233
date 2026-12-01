@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Магазин электроники</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>TechShop</h1>
+        <p>Магазин электроники</p>
+    </header>
+
+    <main class="container">
+        <div class="filter-wrapper">
+            <label class="filter-label">
+                <input type="checkbox" id="fav-filter">
+                Только избранное
+            </label>
+        </div>
+
+        <div class="catalog" id="catalog-container"></div>
+
+        <div class="empty-message" id="empty-message">В избранном пока пусто</div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
